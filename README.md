@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mahadi Hasan
 
-<!--
-**mahadi-hasan-cse/mahadi-hasan-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Lecturer · AI/ML Researcher · Software Engineer
 
-Here are some ideas to get you started:
+> Building intelligent systems, research tools, and practical software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work at the intersection of **software engineering, artificial intelligence,
+machine learning, and computer science education**.
+
+My projects range from AI-powered research tools and NLP systems to
+full-stack applications and developer automation.
+
+---
+
+## `$ whoami`
+
+```text
+Name        → Mahadi Hasan
+Role        → Computer Science & Engineering Lecturer
+Focus       → AI / ML / NLP / Software Engineering
+Currently   → Building AI-powered systems & research tools
+Interests   → LLMs · AI Agents · NLP · ML · HCI
