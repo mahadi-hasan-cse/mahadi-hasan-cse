@@ -91,12 +91,9 @@ Other work includes a faculty research-profile system, a project duty-roster web
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahadi-hasan-cse&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadi-hasan-cse&layout=compact&hide_border=true&cache_seconds=86400" alt="Top Languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahadi-hasan-cse&hide_border=true&cache_seconds=86400" alt="GitHub Streak" height="165"/>
+  <img src="https://img.shields.io/github/followers/mahadi-hasan-cse?style=for-the-badge&color=2F80ED&labelColor=1a1a1a" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/mahadi-hasan-cse?style=for-the-badge&color=F7B500&labelColor=1a1a1a" alt="Stars"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmahadi-hasan-cse&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=27AE60&labelColor=1a1a1a" alt="Public Repos"/>
 </p>
 
 ---
@@ -110,5 +107,3 @@ Other work includes a faculty research-profile system, a project duty-roster web
 </p>
 
 <p align="center"><i>Open to collaboration on NLP, LLM, and AI-for-education research projects.</i></p>
-
-<p align="center"><sub>💡 If the stats widgets above don't render for you, they're live-generated images from external services — they display correctly once this file is in a repo named exactly <code>mahadi-hasan-cse/mahadi-hasan-cse</code> on GitHub.</sub></p>
