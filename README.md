@@ -91,12 +91,12 @@ Other work includes a faculty research-profile system, a project duty-roster web
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahadi-hasan-cse&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahadi-hasan-cse&hide_border=true" alt="GitHub Streak" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=mahadi-hasan-cse&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadi-hasan-cse&layout=compact&hide_border=true&cache_seconds=86400" alt="Top Languages" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadi-hasan-cse&layout=compact&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=mahadi-hasan-cse&hide_border=true&cache_seconds=86400" alt="GitHub Streak" height="165"/>
 </p>
 
 ---
