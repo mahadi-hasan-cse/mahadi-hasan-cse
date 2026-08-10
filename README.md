@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://mahadii.com"><img src="https://img.shields.io/badge/Website-mahadii.com-2F80ED?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:mahadi.lecturer@gmail.com"><img src="https://img.shields.io/badge/Email-mahadi.lecturer%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/mahadi-hasan-cse"><img src="https://img.shields.io/badge/GitHub-mahadi--hasan--cse-181717?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
@@ -103,8 +104,11 @@ Other work includes a faculty research-profile system, a project duty-roster web
 ### 📫 Let's Connect
 
 <p align="center">
+  <a href="https://mahadii.com"><img src="https://img.shields.io/badge/Website-mahadii.com-2F80ED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:mahadi.lecturer@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/mahadi-hasan-cse"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>Open to collaboration on NLP, LLM, and AI-for-education research projects.</i></p>
+
+<p align="center"><sub>💡 If the stats widgets above don't render for you, they're live-generated images from external services — they display correctly once this file is in a repo named exactly <code>mahadi-hasan-cse/mahadi-hasan-cse</code> on GitHub.</sub></p>
